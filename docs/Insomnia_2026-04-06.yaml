@@ -1,0 +1,278 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: S1_R3_R4
+meta:
+  id: wrk_357e73a60a0f4925b621a6b443e9a69f
+  created: 1774888201209
+  modified: 1774888201209
+  description: ""
+collection:
+  - name: Categorias
+    meta:
+      id: fld_6da9728bece947d5bdcb44774a075880
+      created: 1774894866205
+      modified: 1774896155572
+      sortKey: -1774894866205
+      description: ""
+    children:
+      - url: localhost:8080/categorias
+        name: Adicionar
+        meta:
+          id: req_d0f9a8f812c245b79bf3e9addc2f449e
+          created: 1774888233064
+          modified: 1774894981011
+          isPrivate: false
+          description: ""
+          sortKey: -1774894870338
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "qualquer",
+            	"descricao": "qualqier"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/categorias
+        name: Selecionar
+        meta:
+          id: req_26e0d9729f1c490e8be48d8c183f1437
+          created: 1774894732075
+          modified: 1774896162034
+          isPrivate: false
+          description: ""
+          sortKey: -1774894870325.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/categorias/1
+        name: Deletar
+        meta:
+          id: req_7beb16ace45840c4bebeb756864c0401
+          created: 1774894782065
+          modified: 1774896156963
+          isPrivate: false
+          description: ""
+          sortKey: -1774894870313
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/categorias?id=2
+        name: Atualizar
+        meta:
+          id: req_576331ee3e144e238454dad3c8e2ae17
+          created: 1774895342525
+          modified: 1774896072262
+          isPrivate: false
+          description: ""
+          sortKey: -1774894870288
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "qualquer2",
+            	"descricao": "qualqier09090"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Produtos
+    meta:
+      id: fld_20ba98bd700c4997a2f24a49697b370b
+      created: 1774896111584
+      modified: 1774896149913
+      sortKey: -1774896111584
+      description: ""
+    children:
+      - url: localhost:8080/produtos
+        name: Adicionar
+        meta:
+          id: req_09e501aede5241afb361a120c9255bb5
+          created: 1774896118963
+          modified: 1775482504793
+          isPrivate: false
+          description: ""
+          sortKey: -1774896137153
+        method: POST
+        body:
+          mimeType: multipart/form-data
+          params:
+            - name: idCategoria
+              value: "1"
+              description: ""
+              disabled: false
+            - name: nome
+              value: teste001
+              description: ""
+              disabled: false
+            - name: valor
+              value: "100"
+              description: ""
+              disabled: false
+            - name: imagem
+              value: ""
+              description: ""
+              disabled: false
+              fileName: C:\Users\50877612838\Downloads\CJ4456-010 camisa polo
+                preta-500x500.jpg
+              type: file
+        headers:
+          - name: Content-Type
+            value: multipart/form-data
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos
+        name: Atualizar
+        meta:
+          id: req_c7b70a1586074d28bbea6f5fef91460b
+          created: 1774896125250
+          modified: 1775483638287
+          isPrivate: false
+          description: ""
+          sortKey: -1774896137128
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "qualquer2",
+            	"descricao": "qualqier09090"
+            }
+        parameters:
+          - name: Id
+            value: "2"
+            description: ""
+            disabled: false
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos/1
+        name: Deletar
+        meta:
+          id: req_6f3150e09ef9477ab967c95284430b78
+          created: 1774896167368
+          modified: 1775482942011
+          isPrivate: false
+          description: ""
+          sortKey: -1774896137140.5
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:8080/produtos
+        name: Selecionar
+        meta:
+          id: req_632907e1f1124623be1df8122cfa2229
+          created: 1774896172470
+          modified: 1775480368361
+          isPrivate: false
+          description: ""
+          sortKey: -1774896137134.25
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.1
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_e7db86f8781b7befc75aa7fe23725faab5e8d530
+    created: 1774888201232
+    modified: 1774888201232
+environments:
+  name: Base Environment
+  meta:
+    id: env_e7db86f8781b7befc75aa7fe23725faab5e8d530
+    created: 1774888201219
+    modified: 1774888201219
+    isPrivate: false
